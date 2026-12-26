@@ -116,9 +116,11 @@
 
   const urlParams = new URLSearchParams(window.location.search);
   const langParam = urlParams.get("lang");
+  const storedLang = localStorage.getItem("portfolioLang");
+  const browserLang = (navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en";
   let currentLang = (langParam && translations[langParam])
     ? langParam
-    : (localStorage.getItem("portfolioLang") || "en");
+    : (storedLang && translations[storedLang] ? storedLang : browserLang);
   if (!translations[currentLang]) currentLang = "en";
 
   const langButtons = document.querySelectorAll(".lang-btn");
@@ -128,9 +130,11 @@
   const menuToggle = document.getElementById("menuToggle");
   const navLinks = document.getElementById("navLinks");
 
-  function applyLanguage(lang) {
+  function applyLanguage(lang, persist = false) {
     currentLang = lang;
-    localStorage.setItem("portfolioLang", lang);
+    if (persist) {
+      localStorage.setItem("portfolioLang", lang);
+    }
     document.documentElement.lang = lang;
 
     const dict = translations[lang];
@@ -149,7 +153,9 @@
     }
 
     langButtons.forEach((btn) => {
-      const active = btn.getAttribute("data-lang") === lang;
+      const btnLang = btn.getAttribute("data-lang");
+      const active = btnLang === lang;
+      btn.textContent = btnLang.toUpperCase();
       btn.classList.toggle("active", active);
       btn.setAttribute("aria-pressed", active ? "true" : "false");
     });
@@ -157,7 +163,7 @@
 
   langButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      applyLanguage(btn.getAttribute("data-lang"));
+      applyLanguage(btn.getAttribute("data-lang"), true);
     });
   });
 
