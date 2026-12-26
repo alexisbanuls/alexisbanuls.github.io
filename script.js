@@ -8,7 +8,7 @@
       "nav.credentials": "Credentials",
       "nav.contact": "Contact",
       "hero.badge": "Open to Opportunities · Madrid / Hybrid / Remote",
-      "hero.title": "AI Engineer · ML, Computer Vision & Cloud/MLOps · Robotics",
+      "hero.title": "AI Engineer · ML, Computer Vision & Cloud & DevOps · Robotics",
       "hero.lead": "Building real-time AI algorithms (ML, DL, RL, IL, 3D Computer Vision) and 3DGS SLAM / scene graph systems at Universidad de Alcalá (GRAM), bridged with enterprise Cloud & AI infrastructure architectures on AWS, Azure, Terraform, and Kubernetes.",
       "hero.ctaResearch": "Research & Publications",
       "hero.ctaCv": "Download CV (PDF)",
@@ -67,7 +67,7 @@
       "cred.langEn": "English: C1 Certified (British Council)",
       "contact.kicker": "06 // CONTACT",
       "contact.title": "Let’s Connect",
-      "contact.desc": "Open to AI Engineering, Robotics / 3D Computer Vision, and Cloud / MLOps roles in Madrid, hybrid, or remote.",
+      "contact.desc": "Open to AI Engineering, Robotics / 3D Computer Vision, and Cloud & DevOps roles in Madrid, hybrid, or remote.",
       "footer.note": "Madrid, Spain · AI, Robotics & Cloud",
       "toast.copied": "Email copied to clipboard"
     },
@@ -79,7 +79,7 @@
       "nav.credentials": "Formación",
       "nav.contact": "Contacto",
       "hero.badge": "Abierto a oportunidades · Madrid / Híbrido / Remoto",
-      "hero.title": "Ingeniero de IA · ML, Visión por Computador y Cloud/MLOps · Robótica",
+      "hero.title": "Ingeniero de IA · ML, Visión por Computador y Cloud y DevOps · Robótica",
       "hero.lead": "Desarrollando algoritmos de IA en tiempo real (ML, DL, RL, IL, Visión 3D) y sistemas de 3DGS SLAM / scene graphs en la Universidad de Alcalá (GRAM), junto con arquitecturas empresariales de infraestructura Cloud e IA sobre AWS, Azure, Terraform y Kubernetes.",
       "hero.ctaResearch": "Investigación y Publicaciones",
       "hero.ctaCv": "Descargar CV (PDF)",
@@ -138,7 +138,7 @@
       "cred.langEn": "Inglés: C1 Certificado (British Council)",
       "contact.kicker": "06 // CONTACTO",
       "contact.title": "Hablemos",
-      "contact.desc": "Abierto a oportunidades como AI Engineer, Robotics / 3D Computer Vision Engineer y Cloud / MLOps en Madrid, híbrido o remoto.",
+      "contact.desc": "Abierto a oportunidades como AI Engineer, Robotics / 3D Computer Vision Engineer y Cloud & DevOps en Madrid, híbrido o remoto.",
       "footer.note": "Madrid, España · IA, Robótica y Cloud",
       "toast.copied": "Correo copiado al portapapeles"
     }
