@@ -108,7 +108,7 @@
       "cred.langEs": "Español: Nativo / Bilingüe",
       "cred.langEn": "Inglés: C1 Certificado (British Council)",
       "contact.title": "Contacto",
-      "contact.desc": "Puedes contactarme por correo, teléfono, LinkedIn o GitHub.",
+      "contact.desc": "Puedes ponerte en contacto conmigo por correo, teléfono, LinkedIn o GitHub.",
       "footer.note": "Madrid, España",
       "toast.copied": "Correo copiado al portapapeles"
     }
