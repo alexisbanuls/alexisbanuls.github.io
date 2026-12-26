@@ -1,6 +1,7 @@
 (() => {
   const translations = {
     en: {
+      "nav.about": "About",
       "nav.research": "Research",
       "nav.experience": "Experience",
       "nav.stack": "Stack",
@@ -11,6 +12,11 @@
       "hero.ctaResearch": "Research & Publications",
       "hero.ctaCv": "Download CV (PDF)",
       "hero.ctaContact": "Contact",
+      "about.title": "Profile",
+      "about.c1Title": "AI & Robotics",
+      "about.c1Body": "Research Staff in the GRAM Research Group at Universidad de Alcalá, developing AI algorithms (Machine Learning, Deep Learning, Transformers, Reinforcement Learning, Imitation Learning) and real-time ROS 2 pipelines for Social Navigation, 3D mapping, drone SLAM, and online 3D scene graphs.",
+      "about.c2Title": "Cloud & DevOps",
+      "about.c2Body": "Experience as Cloud & AI Infrastructure Architect & DevOps at NTT DATA, designing enterprise Cloud & AI reference architectures and secure AWS/Azure landing zones, building reusable Terraform (IaC) modules, and orchestrating containers on Kubernetes, Docker, and Helm.",
       "research.title": "Publications & Academic Exchange",
       "research.reviewBadge": "Under Review",
       "research.p0Desc": "2nd author (GRAM Research Group, UAH). Online hierarchical 3D Scene Graph generation (Floors → Rooms → Objects) from streaming RGB-D on a 3DGS SLAM backbone. Validated on HM3D-Sem & Matterport3D and deployed online at 4.6 FPS aboard a Hello Robot Stretch 3.",
@@ -51,6 +57,7 @@
       "toast.copied": "Email copied to clipboard"
     },
     es: {
+      "nav.about": "Perfil",
       "nav.research": "Investigación",
       "nav.experience": "Experiencia",
       "nav.stack": "Stack",
@@ -61,6 +68,11 @@
       "hero.ctaResearch": "Investigación y Publicaciones",
       "hero.ctaCv": "Descargar CV (PDF)",
       "hero.ctaContact": "Contacto",
+      "about.title": "Perfil",
+      "about.c1Title": "IA y Robótica",
+      "about.c1Body": "Personal investigador en el Grupo GRAM de la Universidad de Alcalá, desarrollando algoritmos de IA (Machine Learning, Deep Learning, Transformers, Reinforcement Learning, Imitation Learning) y pipelines en tiempo real en ROS 2 para Navegación Social, mapeo 3D, Drone SLAM y online 3D scene graphs.",
+      "about.c2Title": "Cloud y DevOps",
+      "about.c2Body": "Experiencia como Cloud & AI Infrastructure Architect & DevOps en NTT DATA, diseñando arquitecturas de referencia de infraestructura Cloud e IA y landing zones seguras en AWS y Azure, módulos reutilizables en Terraform (IaC) y orquestación en Kubernetes, Docker y Helm.",
       "research.title": "Publicaciones e Intercambio Académico",
       "research.reviewBadge": "En revisión",
       "research.p0Desc": "Segundo autor (Grupo de Investigación GRAM, UAH). Generación online jerárquica de Scene Graphs 3D (Floors → Rooms → Objects) desde RGB-D en streaming sobre 3DGS SLAM. Validado en HM3D-Sem y Matterport3D y desplegado a 4,6 FPS en un Hello Robot Stretch 3.",

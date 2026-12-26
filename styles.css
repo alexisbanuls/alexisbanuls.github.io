@@ -300,37 +300,62 @@ body {
 }
 
 .card {
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-  padding: 24px;
-  box-shadow: 0 1px 2px var(--shadow-1), 0 4px 14px var(--shadow-2);
-  transition: border-color 0.2s ease, background-color 0.2s ease;
+  background: transparent;
+  border: none;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
 }
 
-.card:hover {
-  border-color: var(--border-hover);
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 32px 56px;
+}
+
+.about-card {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
+}
+
+.about-card h3 {
+  font-size: 1.12rem;
+  margin-bottom: 10px;
+}
+
+.about-card p {
+  color: var(--text-muted);
+  font-size: 0.96rem;
 }
 
 /* Research */
 .research-grid {
   display: grid;
   grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
-  gap: 20px;
-  align-items: stretch;
+  gap: 32px 48px;
+  align-items: start;
 }
 
 .research-exchange {
-  display: flex;
-  flex-direction: column;
-  justify-content: flex-start;
-  padding: 28px;
+  border-top: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  padding: 22px 48px 0 0;
+  height: 100%;
 }
 
 .research-pubs {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 0;
+}
+
+.research-pubs .research-card {
+  border-top: 1px solid var(--border);
+  padding: 22px 0;
+}
+
+.research-pubs .research-card:last-child {
+  padding-bottom: 0;
 }
 
 .card-meta {
@@ -380,7 +405,16 @@ body {
 .timeline {
   display: flex;
   flex-direction: column;
-  gap: 20px;
+  gap: 0;
+}
+
+.timeline-item {
+  border-top: 1px solid var(--border);
+  padding: 26px 0;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
 }
 
 .timeline-head {
@@ -431,7 +465,12 @@ body {
 .stack-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: 36px 56px;
+}
+
+.stack-card {
+  border-top: 1px solid var(--border);
+  padding-top: 18px;
 }
 
 .stack-card h3 {
@@ -458,7 +497,12 @@ body {
 .cred-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
+  gap: 36px 56px;
+}
+
+.cred-grid > .card {
+  border-top: 1px solid var(--border);
+  padding-top: 20px;
 }
 
 .cred-grid h3 {
@@ -588,9 +632,15 @@ body {
 
 @media (max-width: 900px) {
   .stack-grid,
+  .about-grid,
   .research-grid,
   .cred-grid {
     grid-template-columns: 1fr;
+  }
+  .research-exchange {
+    border-right: none;
+    padding: 22px 0 0;
+    height: auto;
   }
 }
 
@@ -627,7 +677,6 @@ body {
 }
 
 @media (forced-colors: active) {
-  .card,
   .chip,
   .tag {
     border-color: CanvasText;

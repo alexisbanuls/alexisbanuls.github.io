@@ -11,7 +11,7 @@
   <meta property="og:description" content="AI Engineer focused on Machine Learning, Deep Learning, Transformers, Reinforcement Learning, Imitation Learning, 3D Computer Vision, and Cloud & DevOps." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://alexisbanuls.github.io/" />
-  <link rel="stylesheet" href="./styles.css?v=3" />
+  <link rel="stylesheet" href="./styles.css?v=4" />
 </head>
 <body>
   <header class="site-header">
@@ -21,6 +21,7 @@
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#about" data-i18n="nav.about">About</a>
         <a href="#research" data-i18n="nav.research">Research</a>
         <a href="#experience" data-i18n="nav.experience">Experience</a>
         <a href="#stack" data-i18n="nav.stack">Stack</a>
@@ -58,6 +59,30 @@
           <a href="#research" class="btn btn-primary" data-i18n="hero.ctaResearch">Research &amp; Publications</a>
           <a href="./assets/cv-alexis-banuls-en.pdf" id="cvDownloadLink" class="btn btn-secondary" target="_blank" rel="noopener noreferrer" data-i18n="hero.ctaCv">Download CV (PDF)</a>
           <a href="#contact" class="btn btn-ghost" data-i18n="hero.ctaContact">Contact</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 class="section-title" data-i18n="about.title">Profile</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="card about-card">
+            <h3 data-i18n="about.c1Title">AI &amp; Robotics</h3>
+            <p data-i18n="about.c1Body">
+              Research Staff in the GRAM Research Group at Universidad de Alcalá, developing AI algorithms (Machine Learning, Deep Learning, Transformers, Reinforcement Learning, Imitation Learning) and real-time ROS 2 pipelines for Social Navigation, 3D mapping, drone SLAM, and online 3D scene graphs.
+            </p>
+          </div>
+          <div class="card about-card">
+            <h3 data-i18n="about.c2Title">Cloud &amp; DevOps</h3>
+            <p data-i18n="about.c2Body">
+              Experience as Cloud &amp; AI Infrastructure Architect &amp; DevOps at NTT DATA, designing enterprise Cloud &amp; AI reference architectures and secure AWS/Azure landing zones, building reusable Terraform (IaC) modules, and orchestrating containers on Kubernetes, Docker, and Helm.
+            </p>
+          </div>
         </div>
       </div>
     </section>
@@ -305,6 +330,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="./script.js?v=3"></script>
+  <script src="./script.js?v=4"></script>
 </body>
 </html>
