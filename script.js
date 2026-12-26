@@ -114,7 +114,11 @@
     }
   };
 
-  let currentLang = localStorage.getItem("portfolioLang") || "en";
+  const urlParams = new URLSearchParams(window.location.search);
+  const langParam = urlParams.get("lang");
+  let currentLang = (langParam && translations[langParam])
+    ? langParam
+    : (localStorage.getItem("portfolioLang") || "en");
   if (!translations[currentLang]) currentLang = "en";
 
   const langButtons = document.querySelectorAll(".lang-btn");
@@ -270,8 +274,8 @@
           const dy = projected[i].y - projected[j].y;
           const dist = Math.hypot(dx, dy);
           if (dist < 135) {
-            const alpha = (1 - dist / 135) * 0.24;
-            ctx.strokeStyle = `rgba(34, 211, 238, ${alpha.toFixed(3)})`;
+            const alpha = (1 - dist / 135) * 0.30;
+            ctx.strokeStyle = `rgba(14, 116, 144, ${alpha.toFixed(3)})`;
             ctx.lineWidth = 1;
             ctx.beginPath();
             ctx.moveTo(projected[i].x, projected[i].y);
@@ -283,7 +287,7 @@
 
       projected.forEach((p) => {
         const r = Math.max(1.5, 2.8 * p.scale);
-        ctx.fillStyle = p.amber ? "rgba(245, 158, 11, 0.85)" : "rgba(34, 211, 238, 0.85)";
+        ctx.fillStyle = p.amber ? "rgba(217, 119, 6, 0.88)" : "rgba(14, 116, 144, 0.80)";
         ctx.beginPath();
         ctx.arc(p.x, p.y, r, 0, Math.PI * 2);
         ctx.fill();
