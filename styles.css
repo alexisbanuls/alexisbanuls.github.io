@@ -312,31 +312,25 @@ body {
   border-color: var(--border-hover);
 }
 
-.about-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 20px;
-}
-
-.about-card h3 {
-  font-size: 1.12rem;
-  margin-bottom: 10px;
-}
-
-.about-card p {
-  color: var(--text-muted);
-  font-size: 0.96rem;
-}
-
 /* Research */
 .research-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
   gap: 20px;
+  align-items: stretch;
 }
 
-.research-wide {
-  grid-column: 1 / -1;
+.research-exchange {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding: 28px;
+}
+
+.research-pubs {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
 }
 
 .card-meta {
@@ -594,7 +588,6 @@ body {
 
 @media (max-width: 900px) {
   .stack-grid,
-  .about-grid,
   .research-grid,
   .cred-grid {
     grid-template-columns: 1fr;

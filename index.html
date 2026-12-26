@@ -11,7 +11,7 @@
   <meta property="og:description" content="AI Engineer focused on Machine Learning, Deep Learning, Transformers, Reinforcement Learning, Imitation Learning, 3D Computer Vision, and Cloud & DevOps." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://alexisbanuls.github.io/" />
-  <link rel="stylesheet" href="./styles.css" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
 </head>
 <body>
   <header class="site-header">
@@ -21,7 +21,6 @@
       </a>
 
       <nav class="nav-links" id="navLinks" aria-label="Main navigation">
-        <a href="#about" data-i18n="nav.about">About</a>
         <a href="#research" data-i18n="nav.research">Research</a>
         <a href="#experience" data-i18n="nav.experience">Experience</a>
         <a href="#stack" data-i18n="nav.stack">Stack</a>
@@ -63,30 +62,6 @@
       </div>
     </section>
 
-    <!-- About -->
-    <section id="about" class="section">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title" data-i18n="about.title">Profile</h2>
-        </div>
-
-        <div class="about-grid">
-          <div class="card about-card">
-            <h3 data-i18n="about.c1Title">AI &amp; Robotics</h3>
-            <p data-i18n="about.c1Body">
-              Research Staff in the GRAM Research Group at Universidad de Alcalá, developing AI algorithms (Machine Learning, Deep Learning, Transformers, Reinforcement Learning, Imitation Learning) and real-time ROS 2 pipelines for Social Navigation, 3D mapping, drone SLAM, and online 3D scene graphs.
-            </p>
-          </div>
-          <div class="card about-card">
-            <h3 data-i18n="about.c2Title">Cloud &amp; DevOps</h3>
-            <p data-i18n="about.c2Body">
-              Experience as Cloud &amp; AI Infrastructure Architect &amp; DevOps at NTT DATA, designing enterprise Cloud &amp; AI reference architectures and secure AWS/Azure landing zones, building reusable Terraform (IaC) modules, and orchestrating containers on Kubernetes, Docker, and Helm.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
     <!-- Research & Academic Exchange -->
     <section id="research" class="section section-alt">
       <div class="container">
@@ -95,29 +70,7 @@
         </div>
 
         <div class="research-grid">
-          <article class="card research-card">
-            <div class="card-meta">
-              <span class="tag tag-cyan">IEEE RA-L · 2026</span>
-              <span class="tag tag-amber" data-i18n="research.reviewBadge">Under Review</span>
-            </div>
-            <h3>O3DSG: Online Open-Vocabulary 3D Room Segmentation and Hierarchical Scene Graph Generation</h3>
-            <p data-i18n="research.p0Desc">
-              2nd author (GRAM Research Group, UAH). Online hierarchical 3D Scene Graph generation (Floors → Rooms → Objects) from streaming RGB-D on a 3DGS SLAM backbone. Validated on HM3D-Sem &amp; Matterport3D and deployed online at 4.6 FPS aboard a Hello Robot Stretch 3.
-            </p>
-          </article>
-
-          <article class="card research-card">
-            <div class="card-meta">
-              <span class="tag tag-cyan">ICRA 2026 · Vienna</span>
-              <span class="tag tag-muted" data-i18n="research.lbrBadge">Late Breaking Result</span>
-            </div>
-            <h3>ROOM-3D: Real-Time Unsupervised Online 3D Room Segmentation</h3>
-            <p data-i18n="research.p1Desc">
-              Co-authored with Rafael Flor (GRAM Research Group). Addresses real-time, unsupervised, online 3D room segmentation to enable structured semantic scene understanding for autonomous robots.
-            </p>
-          </article>
-
-          <article class="card research-card research-wide">
+          <article class="card research-card research-exchange">
             <div class="card-meta">
               <span class="tag tag-amber">CEP Exchange · Jiaozuo, China</span>
               <span class="tag tag-muted" data-i18n="research.talkBadge">Invited Speaker</span>
@@ -127,6 +80,30 @@
               Selected for the CEP international academic exchange program for researchers in China. Designed and delivered an English undergraduate technical lecture on structured 3D mapping, drone SLAM, and open-vocabulary robotics, plus a graduate seminar at the Zhixing Graduate Forum on Online 3D Scene Graphs and social navigation.
             </p>
           </article>
+
+          <div class="research-pubs">
+            <article class="card research-card">
+              <div class="card-meta">
+                <span class="tag tag-cyan">IEEE RA-L · 2026</span>
+                <span class="tag tag-amber" data-i18n="research.reviewBadge">Under Review</span>
+              </div>
+              <h3>O3DSG: Online Open-Vocabulary 3D Room Segmentation and Hierarchical Scene Graph Generation</h3>
+              <p data-i18n="research.p0Desc">
+                2nd author (GRAM Research Group, UAH). Online hierarchical 3D Scene Graph generation (Floors → Rooms → Objects) from streaming RGB-D on a 3DGS SLAM backbone. Validated on HM3D-Sem &amp; Matterport3D and deployed online at 4.6 FPS aboard a Hello Robot Stretch 3.
+              </p>
+            </article>
+
+            <article class="card research-card">
+              <div class="card-meta">
+                <span class="tag tag-cyan">ICRA 2026 · Vienna</span>
+                <span class="tag tag-muted" data-i18n="research.lbrBadge">Late Breaking Result</span>
+              </div>
+              <h3>ROOM-3D: Real-Time Unsupervised Online 3D Room Segmentation</h3>
+              <p data-i18n="research.p1Desc">
+                Co-authored with Rafael Flor (GRAM Research Group). Addresses real-time, unsupervised, online 3D room segmentation to enable structured semantic scene understanding for autonomous robots.
+              </p>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -328,6 +305,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="./script.js"></script>
+  <script src="./script.js?v=3"></script>
 </body>
 </html>
